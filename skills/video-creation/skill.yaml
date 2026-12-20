@@ -1,0 +1,5 @@
+name: "video_creation"
+title: "短剧与带货视频制作"
+description: "用本地纯免费工具栈制作竖屏短剧和带货视频，含配音、字幕、贴片、合成与导出，用户要做视频、剪视频、加字幕配音时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

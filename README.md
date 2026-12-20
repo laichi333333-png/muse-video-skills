@@ -1,0 +1,49 @@
+# Muse 视频制作技能集
+
+一套给 Muse（Meta 个人 AI 助手）用的免费技能，面向**竖屏短剧和带货视频**制作：从分镜、锁脸生成、质检，到数字人口播、UGC 带货、原创配乐。全部纯免费路线，不绑卡、不充值、不接付费 API。
+
+## 技能列表
+
+| 技能 | 用途 | 来源与许可证 |
+|---|---|---|
+| [video-creation](skills/video-creation/) | 短剧/带货制作总流程：本地免费工具栈、锁脸分段法、数字人口播、UGC 带货、Video 2 长段导演写法 | 自有整理；方法思路参考多个公开项目并全部改写（见技能内注明），MIT |
+| [video-generation](skills/video-generation/) | AI 视频分段生成与质检：抽帧、参考对比、音频质检、失败段修复 | ss1111119/muse-video-generation v2.1.2，MIT（保留原 LICENSE 与 SOURCES.md），本地适配为竖屏 9:16 |
+| [music-production](skills/music-production/) | 原创配乐：写谱、采样音色渲染、混音母带，输出 WAV/FLAC/MP3+MIDI+分轨 | owoevan-dev/music-skill，MIT（三个插件宿主脚本 GPL-3.0-or-later，见 LICENSES/） |
+
+## 安装方法
+
+把 `skills/` 下的技能目录复制到你的 Muse 自定义技能目录（`~/workspace/custom-skills/`），或在对话里把仓库链接发给 Muse 让它安装。
+
+- video-creation 依赖本地工具栈：FFmpeg、MoviePy、Kokoro TTS（kokoro-onnx）、faster-whisper、Pillow。注意 Kokoro 的传递依赖含 GPL 组件（espeak-ng），仅本地使用，不要打包再分发。
+- music-production 首次运行会下载音色库（完整版约 3.6GB 下载、占约 12GB；也有精简版），需要系统装 FluidSynth 和 FFmpeg。音色库多为 CC0/可商用，默认 GM 库 MIT；Surge XT 为 GPL 独立程序（不影响你做的音乐）。
+- video-generation 的质检脚本只用本地 Python + FFmpeg，无网络、无凭据。
+
+## 使用
+
+装好后直接对 Muse 说需求即可，例如：
+
+- “按锁脸分段法做一条 20 秒竖屏短剧”
+- “用 UGC 带货流程给这个产品写脚本并出片”
+- “给这条视频按情节节奏生成一首专属 BGM”
+
+## 许可证说明
+
+- 本仓库自有内容（video-creation 及各 README）以 MIT 发布。
+- video-generation、music-production 保留各自原作者的 MIT 许可证文件，版权归原作者。
+- music-production 内三个插件宿主脚本为 GPL-3.0-or-later，许可证文本在 `skills/music-production/LICENSES/`。
+- 无许可证项目的方法只以自有改写形式收录，未复制原文。
+
+## 新增技能（2026-12-20）
+
+| 技能 | 用途 | 来源与许可证 |
+|---|---|---|
+| [rea-video](skills/rea-video/) | 拆爆款视频：逐镜头拆解、复刻方案、抽帧对比 | JuneYaooo/rea-video，Apache-2.0；离线免费模式无需 key，付费视觉模型增强跳过 |
+| [novel-outline](skills/novel-outline/) 等 7 个 | 小说→短剧前期：大纲、角色、美术、剧本、站位、分镜、角色参考图 | eternityspring/shuohao-skills，Apache-2.0；character-refs 付费出图选项禁用，只走免费路线 |
+| [lumreels](skills/lumreels/) | 文本转 9:16 竖屏视频（模板化） | lumtekvn/lumreels，MIT；manual/agent 免费模式，付费 LLM API 跳过；配音英/越语 |
+| [toonflow-app](skills/toonflow-app/) | 短剧/漫剧全流程应用（Bun monorepo） | HBAI-Ltd/Toonflow-app，MIT；模型/API 付费部分跳过，不配 key |
+
+安装：rea-video 需 Python 3.10+ 与 opencv-python-headless、PyYAML；lumreels 需 Node >=22，`npm install` 后 `node cli.mjs --help`；toonflow-app 需 Bun，`bun install` 后 `bun run dev`；shuohao 7 技能复制到 custom-skills 即可。
+
+## 一起优化
+
+欢迎一起用、一起改：发现问题或有更好的提示词/流程，提 Issue 说清场景和期望；改代码提 Pull Request，小步提交、注明改了哪个技能。原则：保持纯免费路线（不绑卡、不充值、付费 API 只做可选且默认关）、保留原作者许可证与出处、隐私信息（账号、token、个人素材）不进仓库。
