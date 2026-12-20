@@ -1,0 +1,8 @@
+name: "third_party_skill_review"
+title: "第三方技能链接审查"
+description: "审查用户发来的第三方技能、工具或帖子链接，给出装或不装的明确判断，并在用户选定后只安装选中的部分。"
+category: "Learning and customization"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

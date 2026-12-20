@@ -1,0 +1,8 @@
+name: "faithful_video_replica"
+title: "1:1 复刻不加戏"
+description: "用户要求完整复刻或 1:1 复刻参考视频时，按原片剧本和运镜忠实拆解与执行，不主动加创意建议，只拦侵权、额度等硬问题。"
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -1,0 +1,8 @@
+name: "character_sheet_iteration"
+title: "角色定妆迭代"
+description: "迭代角色定妆图、站位图和分镜参考时锁定不变的部分，只改用户点名的要素，并同步关联图和版本。用户发参考图改角色、换装、换发型或调整站位时使用。"
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

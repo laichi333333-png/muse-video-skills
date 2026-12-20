@@ -1,0 +1,11 @@
+name: "subscription_quota_check"
+title: "额度数字核对"
+description: "修正 subscription_status 的报数方式，每次报额度都现查并分清额度池，避免前后数字不一致。"
+category: "Learning and customization"
+include_in_prompt: false
+amends:
+  skill: subscription_status
+  reviewed_revision: 8b71c77b6a23df16a96ad7baf8b271658e35707aba5ed4aecb209823cb529296
+skill_improvement:
+  managed: true
+  status: active
