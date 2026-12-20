@@ -42,8 +42,9 @@
 | [lumreels](skills/lumreels/) | 文本转 9:16 竖屏视频（模板化） | lumtekvn/lumreels，MIT；manual/agent 免费模式，付费 LLM API 跳过；配音英/越语 |
 | [toonflow-app](skills/toonflow-app/) | 短剧/漫剧全流程应用（Bun monorepo） | HBAI-Ltd/Toonflow-app，MIT；模型/API 付费部分跳过，不配 key |
 | [product-story](skills/product-story/) | 剧情带货编剧：给商品挖品牌真事/借暖新闻，写选题、故事线、完整剧本，把情绪接到试用和下单 | 37800556-boop/product-story-skill，MIT（保留 LICENSE 与出处）；本地加合规护栏：虚构标注、不冒充品牌真事、功效销量核实、艺术加工说明 |
+| [muse-video-replica](skills/muse-video-replica/) | 参考视频复刻：ffprobe 量数、10% 网格读构图、微生理/强动词双档提示词、成片跑偏定向返工 | Jasper1277/muse-video-replica，MIT（保留 LICENSE 与出处，方法整理自 Eric @LiEvancool 公开文章）；纯文本无脚本无 key，本地 ffmpeg/ffprobe 即可；仅自有/已授权素材 |
 
-安装：rea-video 需 Python 3.10+ 与 opencv-python-headless、PyYAML；lumreels 需 Node >=22，`npm install` 后 `node cli.mjs --help`；toonflow-app 需 Bun，`bun install` 后 `bun run dev`；shuohao 7 技能与 product-story 复制到 custom-skills 即可（product-story 纯文本，无依赖、无 key，查新闻用 Muse 自带搜索）。用法示例：“给这个产品找个故事，写一条 60 秒剧情带货故事线”。
+安装：rea-video 需 Python 3.10+ 与 opencv-python-headless、PyYAML；lumreels 需 Node >=22，`npm install` 后 `node cli.mjs --help`；toonflow-app 需 Bun，`bun install` 后 `bun run dev`；shuohao 7 技能、product-story 与 muse-video-replica 复制到 custom-skills 即可（后两者纯文本，无依赖、无 key）。用法示例：“给这个产品找个故事，写一条 60 秒剧情带货故事线”；“把这条参考视频拆成 Muse 复刻提示词，做同款”。
 
 ## 一起优化
 
