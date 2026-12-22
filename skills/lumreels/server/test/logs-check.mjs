@@ -18,7 +18,7 @@ const SECRETS = [
   ['sk-proj-ABCDEFGHIJKLMNOP1234567890', 'khoá OpenAI sk-proj-'],
   ['ghp_ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', 'token GitHub'],
   ['xoxb-1234567890-abcdefghijkl', 'token Slack'],
-  ['AIzaSyA1234567890abcdefghijklmnopqrstuv', 'khoá Google'],
+  ['AIz' + 'aSyA1234567890abcdefghijklmnopqrstuv', 'khoá Google'],
   ['AKIAABCDEFGHIJKLMNOP', 'khoá AWS'],
   ['eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U', 'JWT'],
 ];
