@@ -46,6 +46,22 @@
 
 安装：rea-video 需 Python 3.10+ 与 opencv-python-headless、PyYAML；lumreels 需 Node >=22，`npm install` 后 `node cli.mjs --help`；toonflow-app 需 Bun，`bun install` 后 `bun run dev`；shuohao 7 技能、product-story 与 muse-video-replica 复制到 custom-skills 即可（后两者纯文本，无依赖、无 key）。用法示例：“给这个产品找个故事，写一条 60 秒剧情带货故事线”；“把这条参考视频拆成 Muse 复刻提示词，做同款”。
 
+## 新增技能（2026-12-22）
+
+| 技能 | 用途 | 来源与许可证 |
+|---|---|---|
+| [comic-drama](skills/comic-drama/) | 漫剧/动态漫总控：剧本→分镜清单校验→角色定妆锁定→一镜一关键帧→动态漫运镜→固定声线配音+烧字幕→本地组装→抽帧QA→发布包带AI标识 | 自有整理改写，MIT；候选调研 mengxiujie/ManjuForge（MIT-0）、zenstory-ai/drama-skills（MIT）等只作方向参考，未复制文本/代码；免费 token 只接官方免费额度（Groq/Gemini）与本地开源（Ollama/ComfyUI），盗Key/刷额度/多账号排除，付费 API 默认关 |
+
+安装：comic-drama 复制到 custom-skills 即可，脚本需 Python 3 + Pillow + FFmpeg（`scripts/validate_shots.py` 校验分镜清单，`scripts/assemble.py` 本地组装竖屏成片）。用法示例：“把这个故事做成一集 60 秒竖屏漫剧”。
+
 ## 一起优化
 
 欢迎一起用、一起改：发现问题或有更好的提示词/流程，提 Issue 说清场景和期望；改代码提 Pull Request，小步提交、注明改了哪个技能。原则：保持纯免费路线（不绑卡、不充值、付费 API 只做可选且默认关）、保留原作者许可证与出处、隐私信息（账号、token、个人素材）不进仓库。
+
+## 新增技能（2026-12-28）
+
+| 技能 | 用途 | 来源与许可证 |
+|---|---|---|
+| [video-code-studio](skills/video-code-studio/) | 爆款视频逆向拆解：镜头切分、逐镜三联帧、波形/BPM、主色调、DOSSIER 拆片档案与 6 语言 viewer.html 报告，配合视觉复核反推提示词；纯代码出片 SOP | zhenbai123/GPT-code-video-skills，MIT（保留 LICENSE 与出处）；零依赖 Python 标准库+本地 FFmpeg，skill_finder 的 GitHub 实时检索为可选联网功能，付费 API 无、默认不联网 |
+
+安装：复制到 custom-skills 即可，需 Python 3 + FFmpeg/ffprobe。用法示例：“把这条参考视频拆成逐镜档案并反推提示词”。
