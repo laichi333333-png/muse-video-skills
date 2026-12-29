@@ -65,3 +65,11 @@
 | [video-code-studio](skills/video-code-studio/) | 爆款视频逆向拆解：镜头切分、逐镜三联帧、波形/BPM、主色调、DOSSIER 拆片档案与 6 语言 viewer.html 报告，配合视觉复核反推提示词；纯代码出片 SOP | zhenbai123/GPT-code-video-skills，MIT（保留 LICENSE 与出处）；零依赖 Python 标准库+本地 FFmpeg，skill_finder 的 GitHub 实时检索为可选联网功能，付费 API 无、默认不联网 |
 
 安装：复制到 custom-skills 即可，需 Python 3 + FFmpeg/ffprobe。用法示例：“把这条参考视频拆成逐镜档案并反推提示词”。
+
+## 新增技能（2026-12-29）
+
+| 技能 | 用途 | 来源与许可证 |
+|---|---|---|
+| [voxcpm-voice](skills/voxcpm-voice/) | VoxCPM2 免费配音：文字捏声音、声音克隆、30语言+9方言、情绪标签，48kHz输出；Colab免费T4实测流程 | OpenBMB/VoxCPM，Apache-2.0可商用（权重openbmb/VoxCPM2）；只用免费T4，不绑卡不付费，克隆只用本人/已授权素材 |
+
+安装：复制到 custom-skills 即可，需 Colab CLI 已授权（或本地8GB+显存）。用法示例：“用温柔御姐声给这段台词配音”。
